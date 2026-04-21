@@ -1,0 +1,21 @@
+product_name,category,price,units_per_case,active
+Tide polvo,Product,2.5,12,True
+Roma,Product,2.5,12,True
+Ariel,Product,2.5,12,True
+Tide 10oz,Product,2.5,12,True
+Gain 10oz,Product,2.5,12,True
+Tide Grande,Product,7.5,6,True
+Gain Grande,Product,7.5,6,True
+Tide 24,Product,6.5,6,True
+Awesome,Product,2.5,12,True
+Suaveltel Sheet,Product,2.5,12,True
+Gain Sheet,Product,2.5,12,True
+Downey Grande,Product,4.0,9,True
+Downey Intense,Product,2.5,12,True
+Suavitel azul,Product,2.5,12,True
+Suavitel Sol,Product,2.5,12,True
+Clorox,Product,2.5,12,True
+Soillove,Product,2.5,12,True
+Bag,Other,1.0,100,True
+Soda,Beverages,1.5,24,True
+Water,Beverages,1.25,24,True
